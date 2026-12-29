@@ -4,6 +4,7 @@ date: 2026-11-06T00:00:00.000+00:00
 tags:
 - essay
 layout: post
+banner: /assets/metadata/posts/it-does-not-matter-if-the-data-is-encrypted-og.png
 icon: /assets/blog/email-encryption/unlocked-padlock-emoji.png
 ---
 

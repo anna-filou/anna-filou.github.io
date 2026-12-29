@@ -3,6 +3,7 @@ layout: post
 title: 'Meadow'
 description: 'An Android app inspired by Limit that blocks distracting apps, and turns a meadow clear or foggy to match your mind.'
 permalink: /meadow/
+og_image: /assets/meadow/hero.webp
 sitemap: false
 lightbox: true
 date: 2026-11-10
